@@ -1,0 +1,222 @@
+[
+    {
+        "role": "user",
+        "content": "hii"
+    },
+    {
+        "role": "assistant",
+        "content": "Hii! How are you doing today? Is there anything I can help you with?"
+    },
+    {
+        "role": "user",
+        "content": "my name is prem"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to meet you, Prem! How is your day going so far? Is there anything on your mind that I can help you with?"
+    },
+    {
+        "role": "user",
+        "content": "what's my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Prem!"
+    },
+    {
+        "role": "user",
+        "content": "Hii"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again, Prem! How can I help you today?"
+    },
+    {
+        "role": "user",
+        "content": "what's my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Prem!"
+    },
+    {
+        "role": "user",
+        "content": "how do you know"
+    },
+    {
+        "role": "assistant",
+        "content": "I know your name because you told me earlier in our conversation! When you said \"my name is prem,\" I stored that information so I could remember it while we are chatting."
+    },
+    {
+        "role": "user",
+        "content": "could know who built you ?"
+    },
+    {
+        "role": "assistant",
+        "content": "I was developed by Google."
+    },
+    {
+        "role": "user",
+        "content": "bro but i used u r api to build this locally on my laptop"
+    },
+    {
+        "role": "assistant",
+        "content": "That's awesome! If you are running me locally via the API (using a client like Ollama, LM Studio, or a custom script), then you are essentially hosting an instance of me yourself.\n\nWhen I said I was \"developed by Google,\" I was referring to my underlying model architecture and training. However, the **application layer**\u2014the interface you are typing into right now\u2014was built by you!\n\nSince you\u2019re running this locally, that means:\n\n1.  **You are the one managing the environment:** You\u2019re likely using a specific library (like LangChain, a Python script, or a local server) to feed your prompts into the API.\n2.  **You have full control:** You can customize my system instructions, adjust my temperature, or even hook me up to local files or a database that I wouldn't have access to in a standard cloud interface.\n\nIt\u2019s a great project to work on. Since you're building locally, are you planning to add any special features, like a local knowledge base (RAG) or a specific persona for me?"
+    },
+    {
+        "role": "user",
+        "content": "Hii"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again, Prem! How's everything going with your local setup? Is there anything else you'd like to chat about or any features you're working on today?"
+    },
+    {
+        "role": "user",
+        "content": "Hii "
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again, Prem! It looks like we're caught in a friendly loop of greetings. How are you doing? Is there something specific you'd like to dive into regarding your local setup, or did you just want to say hi?"
+    },
+    {
+        "role": "user",
+        "content": "what is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Prem!"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:29:28.569847"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:29:29.949607"
+    },
+    {
+        "role": "user",
+        "content": "whats my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:09.919455"
+    },
+    {
+        "role": "user",
+        "content": "whats my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:11.068672"
+    },
+    {
+        "role": "user",
+        "content": "did you remember my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:30.350746"
+    },
+    {
+        "role": "user",
+        "content": "did you remember my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:32.350324"
+    },
+    {
+        "role": "user",
+        "content": "w man ",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:39.966038"
+    },
+    {
+        "role": "user",
+        "content": "w man ",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:30:47.139073"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:50:54.562580"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:51:06.311230"
+    },
+    {
+        "role": "user",
+        "content": "hi",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:54:56.831639"
+    },
+    {
+        "role": "user",
+        "content": "hi",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:55:06.802394"
+    },
+    {
+        "role": "user",
+        "content": "op in the chart",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:55:50.768810"
+    },
+    {
+        "role": "user",
+        "content": "op in the chart",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:55:52.714980"
+    },
+    {
+        "role": "user",
+        "content": "hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:59:40.473459"
+    },
+    {
+        "role": "user",
+        "content": "hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T16:59:42.112232"
+    },
+    {
+        "role": "user",
+        "content": "tell me",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T17:03:02.163468"
+    },
+    {
+        "role": "user",
+        "content": "tell me",
+        "tokens_used": 0,
+        "timestamp": "2026-06-21T17:03:03.708683"
+    },
+    {
+        "role": "user",
+        "content": "What's my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-23T13:18:44.063776"
+    },
+    {
+        "role": "user",
+        "content": "What's my name?",
+        "tokens_used": 0,
+        "timestamp": "2026-06-23T13:18:46.315091"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-23T15:35:22.399921"
+    },
+    {
+        "role": "user",
+        "content": "Hii",
+        "tokens_used": 0,
+        "timestamp": "2026-06-23T15:35:23.885685"
+    }
+]

@@ -1,0 +1,15 @@
+#Python 
+
+__pycache__/
+*.pyc
+
+
+#Virtual Envir
+.env
+
+
+
+#Vs code 
+.vscode/
+
+
